@@ -10,7 +10,7 @@
 #include <map>
 #include <vector>
 #include <algorithm> 
-#include <chrono>       // обязательно
+#include <chrono>       // 
 #include <thread>       // для sleep_for
 
 using namespace std::chrono_literals; 
@@ -3671,4 +3671,5 @@ void mainGame(RenderWindow& window)
 {
     GameDay gameDay;
     mainGame(window, gameDay);
+
 }
